@@ -1,74 +1,74 @@
 {
   "catatan": "DATA FIKTIF untuk demo Kemang Data (kemangdata.my.id). Kopi Senja adalah usaha karangan.",
-  "diperbarui": "2026-12-20 02:27 WIB",
+  "diperbarui": "2026-12-21 02:43 WIB",
   "periode": {
-    "dari": "2026-09-22",
-    "sampai": "2026-12-20",
+    "dari": "2026-09-23",
+    "sampai": "2026-12-21",
     "hari": 90
   },
   "total": {
-    "omzet": 704255000,
-    "laba": 392995430,
+    "omzet": 701442000,
+    "laba": 391440140,
     "margin_persen": 55.8
   },
   "per_channel": [
     {
       "channel": "Outlet Kemang",
-      "omzet": 312798000,
-      "laba": 188947000,
+      "omzet": 311832000,
+      "laba": 188368000,
       "margin_persen": 60.4
     },
     {
       "channel": "Outlet Tebet",
-      "omzet": 213039000,
-      "laba": 128759000,
+      "omzet": 211823000,
+      "laba": 128030000,
       "margin_persen": 60.4
     },
     {
       "channel": "GoFood/GrabFood",
-      "omzet": 153751000,
-      "laba": 63277800,
+      "omzet": 153081000,
+      "laba": 63017800,
       "margin_persen": 41.2
     },
     {
       "channel": "Shopee",
-      "omzet": 24667000,
-      "laba": 12011630,
+      "omzet": 24706000,
+      "laba": 12024340,
       "margin_persen": 48.7
     }
   ],
   "produk_terlaris": [
     {
       "produk": "Es Kopi Susu Senja",
-      "terjual": 8770,
-      "omzet": 192940000
+      "terjual": 8751,
+      "omzet": 192522000
     },
     {
       "produk": "Kopi Aren Literan 1L",
-      "terjual": 1159,
-      "omzet": 110105000
+      "terjual": 1152,
+      "omzet": 109440000
     },
     {
       "produk": "Cafe Latte",
-      "terjual": 3315,
-      "omzet": 92820000
+      "terjual": 3290,
+      "omzet": 92120000
     },
     {
       "produk": "Matcha Latte",
-      "terjual": 2359,
-      "omzet": 70770000
+      "terjual": 2348,
+      "omzet": 70440000
     },
     {
       "produk": "Americano",
-      "terjual": 3205,
-      "omzet": 64100000
+      "terjual": 3199,
+      "omzet": 63980000
     }
   ],
   "produk_kurang_laku": [
     {
       "produk": "Red Velvet Latte",
       "terjual": 325,
-      "margin_persen": 51.1
+      "margin_persen": 51.2
     },
     {
       "produk": "Kue Lumpur Pandan",
@@ -82,15 +82,15 @@
     18
   ],
   "kualitas_data": {
-    "baris_mentah": 17990,
+    "baris_mentah": 17939,
     "baris_dobel_dibuang": 90,
     "nama_produk_berbeda": 31,
     "produk_baku": 10,
     "baris_per_sumber": {
-      "kasir_kemang": 7964,
-      "kasir_tebet": 5357,
-      "gofood": 4132,
-      "shopee": 537
+      "kasir_kemang": 7951,
+      "kasir_tebet": 5340,
+      "gofood": 4114,
+      "shopee": 534
     },
     "cek": [
       {
