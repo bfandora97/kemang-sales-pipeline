@@ -1,62 +1,62 @@
 {
   "catatan": "DATA FIKTIF untuk demo Kemang Data (kemangdata.my.id). Kopi Senja adalah usaha karangan.",
-  "diperbarui": "2026-12-31 04:45 WIB",
+  "diperbarui": "2027-01-01 04:40 WIB",
   "periode": {
-    "dari": "2026-10-03",
-    "sampai": "2026-12-31",
+    "dari": "2026-10-04",
+    "sampai": "2027-01-01",
     "hari": 90
   },
   "total": {
-    "omzet": 697086000,
-    "laba": 388637130,
+    "omzet": 695537000,
+    "laba": 387823540,
     "margin_persen": 55.8
   },
   "per_channel": [
     {
       "channel": "Outlet Kemang",
-      "omzet": 308381000,
-      "laba": 186335000,
+      "omzet": 307871000,
+      "laba": 186022000,
       "margin_persen": 60.4
     },
     {
       "channel": "Outlet Tebet",
-      "omzet": 209710000,
-      "laba": 126941000,
+      "omzet": 209353000,
+      "laba": 126743000,
       "margin_persen": 60.5
     },
     {
       "channel": "GoFood/GrabFood",
-      "omzet": 155038000,
-      "laba": 63693400,
+      "omzet": 154567000,
+      "laba": 63480600,
       "margin_persen": 41.1
     },
     {
       "channel": "Shopee",
-      "omzet": 23957000,
-      "laba": 11667730,
-      "margin_persen": 48.7
+      "omzet": 23746000,
+      "laba": 11577940,
+      "margin_persen": 48.8
     }
   ],
   "produk_terlaris": [
     {
       "produk": "Es Kopi Susu Senja",
-      "terjual": 8738,
-      "omzet": 192236000
+      "terjual": 8716,
+      "omzet": 191752000
     },
     {
       "produk": "Kopi Aren Literan 1L",
-      "terjual": 1137,
-      "omzet": 108015000
+      "terjual": 1142,
+      "omzet": 108490000
     },
     {
       "produk": "Cafe Latte",
-      "terjual": 3277,
-      "omzet": 91756000
+      "terjual": 3261,
+      "omzet": 91308000
     },
     {
       "produk": "Matcha Latte",
-      "terjual": 2349,
-      "omzet": 70470000
+      "terjual": 2359,
+      "omzet": 70770000
     },
     {
       "produk": "Americano",
@@ -67,7 +67,7 @@
   "produk_kurang_laku": [
     {
       "produk": "Red Velvet Latte",
-      "terjual": 337,
+      "terjual": 333,
       "margin_persen": 51.5
     },
     {
@@ -82,15 +82,15 @@
     18
   ],
   "kualitas_data": {
-    "baris_mentah": 17850,
+    "baris_mentah": 17801,
     "baris_dobel_dibuang": 90,
     "nama_produk_berbeda": 31,
     "produk_baku": 10,
     "baris_per_sumber": {
-      "kasir_kemang": 7871,
-      "kasir_tebet": 5303,
-      "gofood": 4146,
-      "shopee": 530
+      "kasir_kemang": 7846,
+      "kasir_tebet": 5294,
+      "gofood": 4134,
+      "shopee": 527
     },
     "cek": [
       {
